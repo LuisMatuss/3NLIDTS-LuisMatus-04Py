@@ -1,0 +1,7 @@
+Nombres: luis
+Apellidos: matus
+Edad: 12 anios
+Estatura: 130
+Telefonos: 91298
+Genero: Hombre
+
